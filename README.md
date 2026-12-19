@@ -9,12 +9,10 @@ Desenvolvedor .NET em formação, com foco em back-end com C#, ASP.NET Core e SQ
 - **Front-end:** TypeScript, Angular, JavaScript, HTML, CSS
 - **Ferramentas:** Git, GitHub, Visual Studio
 
-## Projetos
+## Em desenvolvimento
 
-| Projeto | O que faz | Tecnologias |
-| --- | --- | --- |
-| ScreenSound | Cadastro e avaliação de bandas no console | C#, .NET 10 |
-| Caixa Certo (em breve) | Gestão financeira para pequenos negócios | ASP.NET Core, EF Core, SQL |
+**Caixa Certo:** API de gestão financeira para pequenos negócios e MEIs (lançamentos, contas a pagar e a receber, relatórios mensais).
+ASP.NET Core · Entity Framework Core · SQL Server · xUnit · Docker
 
 ## Estudando agora
 
