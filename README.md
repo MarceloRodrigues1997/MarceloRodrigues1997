@@ -1,6 +1,6 @@
-# Marcelo Rodrigues | Desenvolvedor .NET Full Stack
+# Marcelo Rodrigues | Desenvolvedor .NET Júnior
 
-Desenvolvedor .NET em formação, com foco em back-end com C#, ASP.NET Core e SQL, e front-end com TypeScript e Angular. Construo sistemas para problemas reais de pequenas empresas.
+Desenvolvedor .NET Júnior focado em APIs com C#, ASP.NET Core e SQL Server, com front-end em TypeScript e Angular. Construo sistemas para problemas reais de pequenas empresas.
 
 ## Tecnologias
 
