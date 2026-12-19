@@ -12,6 +12,7 @@ Desenvolvedor .NET em formação, com foco em back-end com C#, ASP.NET Core e SQ
 ## Em desenvolvimento
 
 **Caixa Certo:** API de gestão financeira para pequenos negócios e MEIs (lançamentos, contas a pagar e a receber, relatórios mensais).
+
 ASP.NET Core · Entity Framework Core · SQL Server · xUnit · Docker
 
 ## Estudando agora
